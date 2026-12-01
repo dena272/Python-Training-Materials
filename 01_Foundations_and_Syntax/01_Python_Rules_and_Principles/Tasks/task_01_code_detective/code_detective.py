@@ -28,20 +28,21 @@
 # FIXME 1: Add a module docstring at the top of this file
 
 # FIXME 2: Fix syntax error (variable names cannot start with a number)
-1st_player_name = "Alex"
+player_name = "Alex"
 
 # FIXME 3: Fix syntax error ('class' is a reserved Python keyword)
-class = "Mage"
+character_class = "Mage"
 
 # FIXME 4: Constants must follow PEP 8 UPPER_SNAKE_CASE
-max_health = 100
+MAX_HEALTH = 100
 
 # FIXME 5: Standard variables must follow PEP 8 snake_case (not PascalCase)
-PlayerScore = 50
+player_score = 50
 
 # FIXME 6: Fix indentation error (remove unintended leading whitespace)
-    is_active = True
+is_active = True
 
 # FIXME 7: Print the character stats
+print(f"player:{player_name} | class:{character_class} |HEALTH:{MAX_HEALTH} | Score:{player_score}")
 # Expected output format:
 # Player: Alex | Class: Mage | Health: 100 | Score: 50
